@@ -1,0 +1,33 @@
+# Android / Gradle
+.gradle/
+.idea/
+build/
+**/build/
+local.properties
+*.iml
+
+# Backend
+backend/target/
+backend/.gradle/
+
+# Secrets
+.env
+.env.*
+application-local.properties
+local.properties
+
+# Oracle wallet i sertifikati
+wallet/
+Wallet_*/
+*.p12
+*.sso
+*.jks
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

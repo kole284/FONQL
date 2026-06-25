@@ -1,0 +1,13 @@
+target
+.mvn
+*.log
+.env
+.env.*
+application-local.properties
+wallet/
+Wallet_*/
+*.p12
+*.sso
+*.jks
+*.pem
+*.key
